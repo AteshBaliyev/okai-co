@@ -1,0 +1,38 @@
+{
+  "name": "okai-co-monorepo",
+  "version": "1.0.0",
+  "description": "Okai.co - Automated SaaS platform for eBay and Shopify sellers",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "ai-services"
+  ],
+  "scripts": {
+    "start:backend": "npm run start --workspace=backend",
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:ai": "npm run dev --workspace=ai-services",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\" \"npm run dev:ai\"",
+    "build:frontend": "npm run build --workspace=frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "ecommerce",
+    "saas",
+    "shopify",
+    "ebay",
+    "automation",
+    "ai",
+    "supabase",
+    "react",
+    "express"
+  ],
+  "author": "Okai.co Team",
+  "license": "MIT",
+  "dependencies": {
+    "caniuse-lite": "^1.0.30001809"
+  }
+}
